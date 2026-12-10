@@ -1,0 +1,146 @@
+[
+  {
+    "id": "pain",
+    "english": "Pain",
+    "sinhala": "වේදනාව",
+    "tamil": "வலி",
+    "category": "Hospital",
+    "fallbackSentences": {
+      "sinhala": "මට ශරීරයේ වේදනාවක් දැනෙනවා. කරුණාකර මට උදව් කරන්න.",
+      "tamil": "எனக்கு உடலில் வலி இருக்கிறது. தயவுசெய்து எனக்கு உதவுங்கள்.",
+      "english": "I am experiencing pain. Please help me."
+    }
+  },
+  {
+    "id": "chest",
+    "english": "Chest",
+    "sinhala": "පපුව",
+    "tamil": "நெஞ்சு",
+    "category": "Hospital",
+    "fallbackSentences": {
+      "sinhala": "මගේ පපුව ප්‍රදේශයේ අපහසුතාවයක් හෝ වේදනාවක් තිබේ.",
+      "tamil": "என் நெஞ்சுப் பகுதியில் அசௌகரியம் அல்லது வலி உள்ளது.",
+      "english": "I have discomfort or pain in my chest."
+    }
+  },
+  {
+    "id": "head",
+    "english": "Head",
+    "sinhala": "හිස",
+    "tamil": "தலை",
+    "category": "Hospital",
+    "fallbackSentences": {
+      "sinhala": "මගේ හිසේ වේදනාවක් හෝ කැරකිල්ලක් තිබේ.",
+      "tamil": "எனக்கு தலைவலி அல்லது தலைச்சுற்றல் உள்ளது.",
+      "english": "I have pain or dizziness in my head."
+    }
+  },
+  {
+    "id": "stomach",
+    "english": "Stomach",
+    "sinhala": "බඩ",
+    "tamil": "வயிறு",
+    "category": "Hospital",
+    "fallbackSentences": {
+      "sinhala": "මගේ බඩේ වේදනාවක් හෝ අපහසුතාවයක් තිබේ.",
+      "tamil": "எனக்கு வயிற்று வலி அல்லது அசௌகரியம் உள்ளது.",
+      "english": "I have stomach pain or discomfort."
+    }
+  },
+  {
+    "id": "medicine",
+    "english": "Medicine",
+    "sinhala": "බෙහෙත්",
+    "tamil": "மருந்து",
+    "category": "Hospital",
+    "fallbackSentences": {
+      "sinhala": "මට බෙහෙත් ලබා ගැනීමට හෝ මගේ බෙහෙත් ගැන විමසීමට අවශ්‍යයි.",
+      "tamil": "எனக்கு மருந்து பெற வேண்டும் அல்லது என் மருந்தைப் பற்றி கேட்க வேண்டும்.",
+      "english": "I need to get medicine or ask about my prescription."
+    }
+  },
+  {
+    "id": "doctor",
+    "english": "Doctor",
+    "sinhala": "වෛද්‍යවරයා",
+    "tamil": "மருத்துவர்",
+    "category": "Hospital",
+    "fallbackSentences": {
+      "sinhala": "කරුණාකර මට වෛද්‍යවරයෙකු හමුවීමට අවශ්‍යයි.",
+      "tamil": "தயவுசெய்து நான் மருத்துவரைப் பார்க்க வேண்டும்.",
+      "english": "I would like to see a doctor, please."
+    }
+  },
+  {
+    "id": "help",
+    "english": "Help",
+    "sinhala": "උදව්",
+    "tamil": "உதவி",
+    "category": "Police",
+    "fallbackSentences": {
+      "sinhala": "කරුණාකර මට හදිසි උදව් අවශ්‍යයි.",
+      "tamil": "தயவுசெய்து எனக்கு அவசர உதவி தேவை.",
+      "english": "Please, I need help."
+    }
+  },
+  {
+    "id": "since_morning",
+    "english": "Since morning",
+    "sinhala": "උදේ සිට",
+    "tamil": "காலையிலிருந்து",
+    "category": "Hospital",
+    "fallbackSentences": {
+      "sinhala": "මෙම තත්ත්වය අද උදේ සිට පවතී.",
+      "tamil": "இந்த நிலை இன்று காலையிலிருந்து உள்ளது.",
+      "english": "This has been happening since this morning."
+    }
+  },
+  {
+    "id": "complaint",
+    "english": "Complaint",
+    "sinhala": "පැමිණිල්ල",
+    "tamil": "புகார்",
+    "category": "Police",
+    "fallbackSentences": {
+      "sinhala": "මට පැමිණිල්ලක් ඉදිරිපත් කිරීමට අවශ්‍යයි. කරුණාකර සහාය වන්න.",
+      "tamil": "நான் ஒரு புகார் பதிவு செய்ய வேண்டும். தயவுசெய்து உதவுங்கள்.",
+      "english": "I need to file a complaint. Please assist me."
+    }
+  },
+  {
+    "id": "form",
+    "english": "Form",
+    "sinhala": "පෝරමය",
+    "tamil": "படிவம்",
+    "category": "Government",
+    "fallbackSentences": {
+      "sinhala": "කරුණාකර මට අවශ්‍ය පෝරමය ලබා දී එය පුරවන ආකාරය පෙන්වන්න.",
+      "tamil": "தயவுசெய்து எனக்கு தேவையான படிவத்தை வழங்கி அதை நிரப்ப உதவுங்கள்.",
+      "english": "Please give me the required form and show me where to fill it."
+    }
+  },
+  {
+    "id": "payment",
+    "english": "Payment",
+    "sinhala": "ගෙවීම",
+    "tamil": "கட்டணம்",
+    "category": "Bank",
+    "fallbackSentences": {
+      "sinhala": "මට ගෙවීමක් කිරීමට හෝ ගෙවීම් විස්තර දැනගැනීමට අවශ්‍යයි.",
+      "tamil": "நான் கட்டணம் செலுத்த வேண்டும் அல்லது கட்டண விவரங்களை அறிய வேண்டும்.",
+      "english": "I need to make a payment or check payment details."
+    }
+  },
+  {
+    "id": "water",
+    "english": "Water",
+    "sinhala": "වතුර",
+    "tamil": "தண்ணீர்",
+    "category": "Hospital",
+    "fallbackSentences": {
+      "sinhala": "කරුණාකර මට බීමට වතුර ටිකක් ලබා දෙන්න පුළුවන්ද?",
+      "tamil": "தயவுசெய்து எனக்கு குடிக்க சிறிது தண்ணீர் தர முடியுமா?",
+      "english": "Could you please give me some drinking water?"
+    }
+  }
+]
