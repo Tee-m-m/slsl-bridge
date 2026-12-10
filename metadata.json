@@ -1,0 +1,6 @@
+{
+  "name": "SLSL Bridge",
+  "description": "On-device Sri Lankan Sign Language communication aid for hospital, police, bank, and government counters with simultaneous Sinhala, Tamil, and English output.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
