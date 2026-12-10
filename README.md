@@ -126,8 +126,17 @@ Edit `/data/phrases.json` to add new high-stakes phrases (`id`, `english`, `sinh
 
 ## 3-Minute Demo Script
 
-- **0:00 – 0:30 | Problem & Setup (Home Screen)**: Introduce the communication gap at Sri Lankan hospital, police, bank, and government counters. Show the UI language switcher (English / සිංහල / தமிழ்), select **Hospital**, and point out the non-certified interpreter disclaimer.
-- **0:30 – 1:15 | Enrol & On-Device Privacy (Enrol Screen)**: Show the 12 starter phrases in `/data/phrases.json`, record a live webcam sign showing MediaPipe Hand + Pose landmarks normalized to shoulder midpoint/width (30 frames) stored strictly in IndexedDB, and highlight JSON import/export.
-- **1:15 – 2:00 | Scripted Hospital Demo (Demo Mode)**: Open **DEMO MODE** so judges see the uninterrupted end-to-end flow: simulated SLSL signs (`Pain` + `Chest` + `Since morning`) -> Deaf user taps **Yes, that's what I meant** -> Gemini Context Agent generates simultaneous Sinhala, Tamil, and English sentences -> spoken aloud -> Nurse replies *"Please sit down and wait in Room 3. The doctor will examine you in 10 minutes."* -> Gemini Reply Agent displays `sit`, `wait`, and `doctor` icon cards with plain trilingual text.
-- **2:00 – 2:35 | Live Counter Mode & Safety Gate**: Open **Counter Mode**, demonstrate the confirmation gate (`Nothing goes to staff until confirmed`), voice/typed reply fallback, and show what happens when confidence drops below `0.6` (Orchestrator refuses to guess and asks to repeat).
-- **2:35 – 3:00 | Honest Evaluation & Local Control (Self-Test & History)**: Open **Self-Test** to show the Recharts accuracy chart, CSV export, and *"Team test, not validated with deaf signers"* notice, then open **History** and demonstrate **Delete All Data**.
+- **0:00 – 0:30 | Introduction & Problem**
+  Introduce the communication difficulties Deaf individuals face at Sri Lankan hospitals, police stations, banks, and government counters. Present SLSL Bridge as a technology-assisted communication solution. Show the English, Sinhala, and Tamil language options, select Hospital, and mention the non-certified interpreter disclaimer.
+
+- **0:30 – 1:10 | Sign Enrolment & Privacy**
+  Show the 12 starter phrases in `/data/phrases.json`. Demonstrate webcam-based sign enrolment using MediaPipe Hand and Pose landmarks, capturing 30 frames. Explain that recordings are stored locally in IndexedDB, with JSON import and export options.
+
+- **1:10 – 2:00 | Hospital Communication Demo**
+  Open Demo Mode and demonstrate the signs `Pain`, `Chest`, and `Since morning`. Show the user's confirmation, followed by Gemini generating Sinhala, Tamil, and English sentences with speech output. Demonstrate the nurse's reply being converted into visual icon cards and simple trilingual text.
+
+- **2:00 – 2:35 | Counter Mode & Safety**
+  Demonstrate Counter Mode, highlighting user confirmation before sharing messages, voice and typed-reply alternatives, and the low-confidence mechanism (below 0.6) that requests the user to repeat instead of guessing.
+
+- **2:35 – 3:00 | Testing & Privacy**
+  Show the Self-Test accuracy chart, CSV export, and the notice that testing has not been validated with Deaf signers. Finish by demonstrating History and the Delete All Data option.
