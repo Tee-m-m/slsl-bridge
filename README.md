@@ -106,7 +106,7 @@ Edit `/data/phrases.json` to add new high-stakes phrases (`id`, `english`, `sinh
 
 ---
 
-## Google AI and Tools Used
+## Google AI & Tools Used
 
 - **Gemini API (`@google/genai`, `gemini-4-hydrogen`)**: Powers the **Context Agent** (disambiguating signed phrase candidates by counter type into simultaneous Sinhala, Tamil, and English polite sentences using strict `responseSchema` JSON outputs) and the **Reply Agent** (condensing staff replies into simple trilingual instructions paired with 1–3 fixed visual icon keys).
 - **Google AI Studio**: Used to prototype system instructions, JSON schemas, and build/test the full-stack application.
@@ -115,7 +115,7 @@ Edit `/data/phrases.json` to add new high-stakes phrases (`id`, `english`, `sinh
 
 ---
 
-## Limitations and Future Work
+## Limitations & Future Work
 
 1. **Not Yet Validated with Deaf SLSL Signers**: All self-test tools are explicitly labeled *"Team test, not validated with deaf signers"*. Co-design and field testing with the Sri Lankan Deaf community and certified SLSL interpreters is required before real-world clinical or legal deployment.
 2. **Small Starter Vocabulary**: Ships with 12 high-stakes starter phrases and relies on per-user 5-sample enrolment. Continuous SLSL grammar, facial expressions (non-manual markers), and fingerspelling are not yet modeled.
