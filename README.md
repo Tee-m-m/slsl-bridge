@@ -1,5 +1,7 @@
 # SLSL Bridge
 
+<img src = "interfaces/english.png">
+
 **SLSL Bridge** is an on-device Sri Lankan Sign Language (SLSL) communication aid built for public service counters — hospitals, police desks, banks, and government offices — where no sign language interpreter is present.
 
 > **Disclaimer:** SLSL Bridge is a communication aid only and is **not** a certified SLSL interpreter. All recognition outputs require explicit signer confirmation before being shown or spoken to counter staff.
